@@ -9,6 +9,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+# The installed MQSS transport may link SimpleAmqpClient against system
+# Boost::chrono; resolve that imported target before consuming the package.
+find_package(Boost REQUIRED COMPONENTS chrono)
 find_package(mqss REQUIRED)
 find_package(spdlog REQUIRED)
 find_package(Threads REQUIRED)
