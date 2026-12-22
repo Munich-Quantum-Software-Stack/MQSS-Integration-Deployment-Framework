@@ -613,6 +613,7 @@ Circuit exchange formats
 | CIRCUIT_FORMAT_QPY | 9 |  |
 | CIRCUIT_FORMAT_IQMJSON | 10 |  |
 | CIRCUIT_FORMAT_BATCHJOB | 11 |  |
+| CIRCUIT_FORMAT_QIRPULSE_DRAFT_V1 | 12 | Experimental wire tag; not an Alliance-standardized QIR profile. (Tracking: GTC27) |
 
 
 
